@@ -1,0 +1,12 @@
+backup_original/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+tests/
+data/uploads/*.csv
+data/predictions*.csv
+.git/
+.gitignore
+*.log
